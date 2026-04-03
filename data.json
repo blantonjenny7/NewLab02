@@ -1,0 +1,29 @@
+{
+    "chart_title": "My Hours Spent In A Day",
+    "data_points": [
+        {
+            "label": "Working Out",
+            "value": 2
+        },
+        {
+            "label": "Cooking",
+            "value": 3
+        },
+        {
+            "label": "Driving",
+            "value": 0
+        },
+        {
+            "label": "Studying",
+            "value": 4
+        },
+        {
+            "label": "Sleeping",
+            "value": 8
+        },
+        {
+            "label": "Phone screen time",
+            "value": 2
+        }
+    ]
+}
